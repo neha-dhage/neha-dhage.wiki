@@ -1,17 +1,15 @@
 Hi there, here is my profile.
 
-NEHA DHAGE
-San Ramon, CA | 610-554-4876 | nehadhage@gmail.com |linkedin.com/in/nehadhage
+**NEHA DHAGE**
+**San Ramon, CA | 610-554-4876 | nehadhage@gmail.com |linkedin.com/in/nehadhage**
 
 I am a recent graduate from School of Information at UC Berkeley with Master of Information and Cyber Security (MICS)
 and Certificate in Applied Data Science, with academic research and projects focused on AI security, Adversarial
 Machine Learning, and Policy-driven Governance of emerging technologies. 
 
-I am a cybersecurity and Technology risk professional with over nine years of experience in enterprise security governance, risk and control and auditing, across financial services and technology industries. 
+I am a Cybersecurity and Technology risk professional with over nine years of experience in enterprise security governance, risk and control and auditing, across financial services and technology industries. I am also experienced in translating complex technical risks into actionable governance and control frameworks and collaborating with cross-functional stakeholders including engineers, security teams, regulators, and policy practitioners.
 
-I am experienced in translating complex technical risks into actionable governance and control frameworks and collaborating with cross-functional stakeholders including engineers, security teams, regulators, and policy practitioners.
-
-TECHNICAL AND POLICY EXPERTISE
+**TECHNICAL AND POLICY EXPERTISE**
 
 - AI and Cyber Security, Machine Learning (ML) and Adversarial ML, Natural Language Processing and Deep
 Learning
@@ -21,25 +19,27 @@ and Mitigation.
 Collaborative documentation tools, Technical Documentation and Analytical Reporting, Policy and procedure
 creation.
 
-EDUCATION, RESEARCH AND TECHNICAL PROJECTS
+**EDUCATION, RESEARCH AND TECHNICAL PROJECTS**
 
-University of California, Berkeley - 
-MASTER OF INFORMATION AND CYBERSECURITY (MICS) AUG 2024 – MAY 2026
-CERTIFICATE OF APPLIED DATA SCIENCE JAN 2025 – AUG 2025
+_University of California, Berkeley -_
+
+_MASTER OF INFORMATION AND CYBERSECURITY (MICS) AUG 2024 – MAY 2026_
+
+_CERTIFICATE OF APPLIED DATA SCIENCE JAN 2025 – AUG 2025_
 
 Coursework –
-o Web Application Security Assessment
-o Cryptography for Cyber and Network Security
-o Operating Systems Security
-o Network Security
-o Software Security
-o Security Operations
-o Privacy Engineering
-o Applied Machine Learning for Cybersecurity
-o Natural Language Processing with Deep Learning
-o Research Design and Applications for Data and Analysis
+* Web Application Security Assessment
+* Cryptography for Cyber and Network Security
+* Operating Systems Security
+* Network Security
+* Software Security
+* Security Operations
+* Privacy Engineering
+* Applied Machine Learning for Cybersecurity
+* Natural Language Processing with Deep Learning
+* Research Design and Applications for Data and Analysis
 
-Research and Technical projects in Adversarial Machine Learning, Deep Learning, Natural Language Processing and Agent Security-
+_Research and Technical projects in Adversarial Machine Learning, Deep Learning, Natural Language Processing and Agent Security-_
 
 1) Agent Credential Firewall (CAPSTONE PROJECT - SPRING 2026)
 
@@ -107,7 +107,7 @@ crafted adversarial perturbations, attack success increases with increase in per
 and simple input-transformation defenses can help, with JPEG compression outperforming Gaussian
 noise for subtle FGSM attacks.
 
-CITRIS and The Banatao Institute – UC Berkeley - TECH POLICY DESIGN: PLATFORM GOVERNANCE FOR AN AI-DRIVEN WORLD (OCT 2025 – FEB 2026)
+_CITRIS and The Banatao Institute – UC Berkeley - TECH POLICY DESIGN: PLATFORM GOVERNANCE FOR AN AI-DRIVEN WORLD (OCT 2025 – FEB 2026)_
 
 This course engaged students from various schools at UC Berkeley with pressing issues in trust and safety,
 content moderation, algorithmic transparency, legislative process in California and US and emerging
@@ -125,7 +125,7 @@ academic and policy audiences.
 - Program culminated in final presentations to legislative staffers, policymakers and other key stakeholders
 at Sacramento in Feb 2026.
 
-CERTIFICATIONS
+**CERTIFICATIONS**
 
 - Cybersecurity Audit Certificate (CSXA) – (#2024-920143-CSXA) Apr. 2024
 - Certified in Cybersecurity (CC) – (#729604) Dec. 2023
@@ -133,9 +133,10 @@ CERTIFICATIONS
 - Certified Data Privacy Solutions Engineer (CDPSE) – #2114689 Mar. 2021
 - Certified Information Systems Auditor (CISA) – #16135170 Dec. 2016
 
-PROFESSIONAL EXPERIENCE
-ISC2 (International Information System Security Certification Consortium). San Ramon, CA
-Security Certifications Designer and Review SME Apr 2024 – May 2024
+**PROFESSIONAL EXPERIENCE**
+
+_ISC2 (International Information System Security Certification Consortium). San Ramon, CA_
+_Security Certifications Designer and Review SME Apr 2024 – May 2024_
 
 - Selected by the International Information System Security Certification Consortium (ISC2) to develop and
 review globally recognized security certification exams.
@@ -144,11 +145,11 @@ alignment with industry standards.
 - Led and participated in roundtable discussions to shape exam content and maintain the integrity of
 certification programs for candidates worldwide.
 
-Career Break San Ramon, CA
-- Period of focused preparation for Graduate school and Security certifications. Sept 2023 – Aug 2024
+_Career Break San Ramon, CA_
+_- Period of focused preparation for Graduate school and Security certifications. Sept 2023 – Aug 2024_
 
-BANK OF MONTREAL (Formerly Bank of the West). San Ramon, CA
-Senior Auditor II, Vice President – Technology Internal Audit Oct 2017 – Sept 2023
+_BANK OF MONTREAL (Formerly Bank of the West). San Ramon, CA__
+_Senior Auditor II, Vice President – Technology Internal Audit Oct 2017 – Sept 2023_
 
 - Led and managed enterprise-wide IT and Cyber security audits with a team of four associates and cross functional
 teams.
@@ -163,8 +164,8 @@ practices, to create customized testing procedures. This helped to build efficie
 - Mentored and trained junior auditors on cybersecurity frameworks and audit methodology, translating
 technical concepts into structured training and guidance, resulting in highly trained staff.
 
-ERNST & YOUNG (EY), Sacramento, CA
-Senior IT Auditor — Risk Advisory Services Jun 2014 – Aug 2017
+_ERNST & YOUNG (EY), Sacramento, CA_
+_Senior IT Auditor — Risk Advisory Services Jun 2014 – Aug 2017_
 
 - Led IT advisory and attestation projects in accordance with industry audit standards and regulatory requirements
 for large public and private entities (more than 10,000 employees) in Technology, Healthcare and Retail industry.
@@ -177,42 +178,43 @@ complexity leading to efficient and timely delivery of audit results.
 - Produced structured, technical and written and visual materials explaining complex security systems, risks, and
 governance frameworks for diverse audiences including regulators, engineers, executives, and policymakers.
 
-SAPIENS (Formerly Adaptik Corporation), Bethlehem, PA
-Software Quality Assurance Analyst Aug 2012 – Jun 2014
+_SAPIENS (Formerly Adaptik Corporation), Bethlehem, PA_
+_Software Quality Assurance Analyst Aug 2012 – Jun 2014_
 
 - Managed software and system testing, lifecycle of defects, and response to production issues as the Software
 Quality Assurance Analyst for Property and Casualty (P&C) Insurance software solution suite.
 
-COGNIZANT TECHNOLOGY SOLUTIONS, Pune, India
-Software Engineer Nov 2009 – Jul 2010
+_COGNIZANT TECHNOLOGY SOLUTIONS, Pune, India_
+_Software Engineer Nov 2009 – Jul 2010_
+
 - Managed product delivery for Mainframe banking application and acted as liaison between client, offshore, and
 onsite teams for solution delivery
 
-TECH MAHINDRA (Formerly Satyam Computer Services), Pune, India
-Software Engineer Sep 2006 – Nov 2009
+_TECH MAHINDRA (Formerly Satyam Computer Services), Pune, India_
+_Software Engineer Sep 2006 – Nov 2009_
 
 - Designed and implemented new solutions for Mainframe banking applications. Led the entire lifecycle of product
 development including delivery and support post implementation. Trained new staff on best practices for software
 development.
 
-PUBLICATION
+**PUBLICATION**
 
 Published research – Braunschweig, B., Dhage, N., Viera, M. J., Seaman, C., Sampath, S., & Koru, A. G. (2012).
 Studying volatility predictors in open source software. In Proceedings of the 2012 ACM-IEEE International
 Symposium on Empirical Software Engineering and Measurement (pp. 181-190). IEEE.
 https://doi.org/10.1145/2372251.2372286
 
-EARLIER EDUCATION
+**EARLIER EDUCATION**
 
-University of Maryland, Baltimore County - MASTER OF SCIENCE (MS), INFORMATION SYSTEMS, MD 2010 - 2012 GPA 3.972
+_University of Maryland, Baltimore County - MASTER OF SCIENCE (MS), INFORMATION SYSTEMS, MD 2010 - 2012 GPA 3.972_
 
 Relevant coursework –
-o Advanced Database Projects
-o Structural System Analysis and Design
-o Project and Systems Engineering Management
-o Project Management Operations
-o Financial Management
-o Advanced Field Research Methods - (Qualitative Research Methods)
-o Advanced Experimental Design Methods - (Quantitative Research Methods)
+* Advanced Database Projects
+* Structural System Analysis and Design
+* Project and Systems Engineering Management
+* Project Management Operations
+* Financial Management
+* Advanced Field Research Methods - (Qualitative Research Methods)
+* Advanced Experimental Design Methods - (Quantitative Research Methods)
 
-Nagpur University, India BACHELOR OF ENGINEERING (BE), ELECTRICAL ENGINEERING 2002 - 2006
+_Nagpur University, India BACHELOR OF ENGINEERING (BE), ELECTRICAL ENGINEERING 2002 - 2006_
