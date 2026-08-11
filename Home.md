@@ -7,7 +7,7 @@ I am a recent graduate from School of Information at UC Berkeley with Master of 
 and Certificate in Applied Data Science, with academic research and projects focused on AI security, Adversarial
 Machine Learning, and Policy-driven Governance of emerging technologies. 
 
-I am a Cybersecurity and Technology risk professional with over nine years of experience in enterprise security governance, risk and control and auditing, across financial services and technology industries. I am also experienced in translating complex technical risks into actionable governance and control frameworks and collaborating with cross-functional stakeholders including engineers, security teams, regulators, and policy practitioners.
+I am a cybersecurity and technology risk professional with over nine years of experience in enterprise security governance, risk and control and auditing, across financial services and technology industries. I am also experienced in translating complex technical risks into actionable governance and control frameworks and collaborating with cross-functional stakeholders including engineers, security teams, regulators, and policy practitioners.
 
 **TECHNICAL AND POLICY EXPERTISE**
 
