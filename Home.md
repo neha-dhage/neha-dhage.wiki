@@ -23,6 +23,7 @@ creation.
 **EDUCATION, RESEARCH AND TECHNICAL PROJECTS**
 
 _Center for AI and Digital Policy - CAIDP FALL 2026 AI POLICY CLINIC RESEARCH GROUP SEP 2026 - NOV 2026_
+_
 ● The AI Policy Clinic is an intensive, interdisciplinary, semester-long course established to teach future
 leaders in the AI policy field fundamental skills in AI policy analysis, research, and evaluation.
 ● Topics include key AI issues and policy frameworks, such as AI regulation and governance, research
