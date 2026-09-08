@@ -23,14 +23,10 @@ creation.
 **EDUCATION, RESEARCH AND TECHNICAL PROJECTS**
 
 _Center for AI and Digital Policy - CAIDP FALL 2026 AI POLICY CLINIC RESEARCH GROUP SEP 2026 - NOV 2026_
-_
-● The AI Policy Clinic is an intensive, interdisciplinary, semester-long course established to teach future
-leaders in the AI policy field fundamental skills in AI policy analysis, research, and evaluation.
-● Topics include key AI issues and policy frameworks, such as AI regulation and governance, research
-methods, and skills in drafting policy statements.
-● Research group (RG) members will participate in CAIDP’s core activities in the context of the AI Policy
-Clinic, with a focus on human rights and global AI frameworks, including the UNESCO Recommendation on
-the Ethics of AI, the OECD AI Principles, the EU AI Act, and the Council of Europe AI Treaty.
+
+* The AI Policy Clinic is an intensive, interdisciplinary, semester-long course established to teach future leaders in the AI policy field fundamental skills in AI policy analysis, research, and evaluation.
+* Topics include key AI issues and policy frameworks, such as AI regulation and governance, research methods, and skills in drafting policy statements.
+* Research group (RG) members will participate in CAIDP’s core activities in the context of the AI Policy Clinic, with a focus on human rights and global AI frameworks, including the UNESCO Recommendation on the Ethics of AI, the OECD AI Principles, the EU AI Act, and the Council of Europe AI Treaty.
 
 _University of California, Berkeley -_
 
