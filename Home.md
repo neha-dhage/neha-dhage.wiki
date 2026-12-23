@@ -1,13 +1,15 @@
-Hi there, here is my profile.
+
 
 **NEHA DHAGE**
 **San Ramon, CA | 610-554-4876 | nehadhage@gmail.com |linkedin.com/in/nehadhage**
 
-I am a recent graduate from School of Information at UC Berkeley with Master of Information and Cyber Security (MICS)
+Recent graduate from School of Information at UC Berkeley with Master of Information and Cyber Security (MICS)
 and Certificate in Applied Data Science, with academic research and projects focused on AI security, Adversarial
-Machine Learning, and Policy-driven Governance of emerging technologies. 
-
-I am a cybersecurity and technology risk professional with over nine years of experience in enterprise security governance, risk and control and auditing, across financial services and technology industries. I am also experienced in translating complex technical risks into actionable governance and control frameworks and collaborating with cross-functional stakeholders including engineers, security teams, regulators, and policy practitioners. Currently, part of the AI Policy Research group at
+Machine Learning, and Policy-driven Governance of emerging technologies. Cybersecurity and Technology risk
+professional with over nine years of experience in enterprise security governance, risk and control and auditing,
+across financial services and technology industries. Experienced in translating complex technical risks into
+actionable governance and control frameworks and collaborating with cross-functional stakeholders including
+engineers, security teams, regulators, and policy practitioners. Currently, part of the AI Policy Research group at
 Center for AI and Digital Policy (CAIDP).
 
 **TECHNICAL AND POLICY EXPERTISE**
@@ -26,7 +28,7 @@ _Center for AI and Digital Policy - CAIDP FALL 2026 AI POLICY CLINIC RESEARCH GR
 
 * The AI Policy Clinic is an intensive, interdisciplinary, semester-long course established to teach future leaders in the AI policy field fundamental skills in AI policy analysis, research, and evaluation.
 * Topics include key AI issues and policy frameworks, such as AI regulation and governance, research methods, and skills in drafting policy statements.
-* Research group (RG) members will participate in CAIDP’s core activities in the context of the AI Policy Clinic, with a focus on human rights and global AI frameworks, including the UNESCO Recommendation on the Ethics of AI, the OECD AI Principles, the EU AI Act, and the Council of Europe AI Treaty.
+* Research group (RG) members participated in CAIDP’s core activities in the context of the AI Policy Clinic, with a focus on human rights and global AI frameworks, including the UNESCO Recommendation on the Ethics of AI, the OECD AI Principles, the EU AI Act, and the Council of Europe AI Treaty. Contributed to the 2027 AI Policy Index created by CAIDP annually by researching the policy developments for a specific country. Passed the clinic with distinction.
 
 _University of California, Berkeley -_
 
